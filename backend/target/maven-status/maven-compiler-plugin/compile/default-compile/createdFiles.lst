@@ -1,0 +1,5 @@
+com\gerenciadormedicamentos\GerenciadorMedicamentosApplication.class
+com\gerenciadormedicamentos\model\Medicamento.class
+com\gerenciadormedicamentos\repository\MedicamentoRepository.class
+com\gerenciadormedicamentos\controller\MedicamentoController.class
+com\gerenciadormedicamentos\service\MedicamentoService.class
